@@ -1,0 +1,11 @@
+Welcome to the merge-folders wiki!
+Looking to learn, more always.
+
+Currently I would like to learn more programming, but these are project ideas I'd like to start or even find a current project supporting these features I feel important to be easier and more understood with additional options I see in other programs but not all together, or even separate as a set of tools.  
+
+I'd like to merge folders, and not get duplicates even if the file was renamed or moved, and I'm open to multiple steps.
+
+I'm eventually to sort and organize a large storage folder with backups, unorganized, with several duplicate copies from old hard drives, I have a few types like trying to put in to categories for a media center, of files for pictures, movies, videos, ebooks, pdfs, websites, etc.  
+
+I'd like smart folder/label type sorting in a file system or more tagging options like I am starting to see.
+
