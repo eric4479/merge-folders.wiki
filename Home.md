@@ -9,3 +9,4 @@ I'm eventually to sort and organize a large storage folder with backups, unorgan
 
 I'd like smart folder/label type sorting in a file system or more tagging options like I am starting to see.
 
+Currently I'm using rsync any folder's with albums into a main music folder, to overwrite dups with the same name&size, then I will use dupeguru to find duplicates.  I plan to use picard to tag music, and digiKam to sort photos, and Calibre for docs.  
