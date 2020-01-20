@@ -10,6 +10,6 @@ I'm eventually to sort and organize a large storage folder with backups, unorgan
 
 I'd like smart folder/label type sorting in a file system or more tagging options like I am starting to see.
 
-Currently I'm using rsync any folder's with albums into a main music folder, to overwrite dups with the same name&size, then I will use dupeguru to find duplicates.  I plan to use picard to tag music, and digiKam to sort photos, and Calibre for docs.  
+Currently I'm using rsync any folder's with albums into a main music folder, to overwrite dups with the same name&size, then I will use dupeguru to find duplicates.  I plan to use picard to tag music, and digiKam to sort photos, and Calibre for docs.  Not finding all these albums, which free programs uses the best current metatagger databases.
 
-I guess my next option would be just to use a de-duplication file system, and just copy everything there.
+
