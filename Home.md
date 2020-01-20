@@ -1,5 +1,5 @@
 Welcome to the merge-folders wiki!
-Looking to learn, more always.
+Looking to learn.
 
 Currently I would like to learn more programming, but these are project ideas I'd like to start or even find a current project supporting these features I feel important to be easier and more understood with additional options I see in other programs but not all together, or even separate as a set of tools.  
 
